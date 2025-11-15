@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  color: white;
+  text-align: center;
+}
+
+header {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #f1c40f;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #f1c40f;
+}
+
+.hero {
+  margin-top: 100px;
+}
+
+.btn {
+  background: #f1c40f;
+  color: black;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 15px;
+}
+
+.btn:hover {
+  background: #d4ac0d;
+}
+
+.form-container {
+  background: rgba(0, 0, 0, 0.7);
+  width: 350px;
+  margin: 100px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+.form-container h2 {
+  color: #f1c40f;
+}
+
+input, select {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.confirm-box {
+  background: rgba(0,0,0,0.7);
+  width: 400px;
+  margin: 150px auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
